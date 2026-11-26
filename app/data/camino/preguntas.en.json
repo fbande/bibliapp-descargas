@@ -1,0 +1,1896 @@
+{
+  "v": 1,
+  "idioma": "en",
+  "preguntas": [
+    {
+      "id": "q001",
+      "tema": "patriarcas",
+      "p": "What did God command Noah to build?",
+      "o": [
+        "An ark",
+        "A tower",
+        "A temple"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 6, 14-16"
+      },
+      "cita": null,
+      "explica": "God tells Noah to build an ark.",
+      "verificada": true
+    },
+    {
+      "id": "q002",
+      "tema": "patriarcas",
+      "p": "How long did the rain fall upon the earth during the flood?",
+      "o": [
+        "Forty days and forty nights",
+        "Seven days and seven nights",
+        "One hundred days and one hundred nights"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 7, 12"
+      },
+      "cita": null,
+      "explica": "The rain fell for forty days and forty nights.",
+      "verificada": true
+    },
+    {
+      "id": "q003",
+      "tema": "patriarcas",
+      "p": "From what did God form man?",
+      "o": [
+        "From the waters of the sea",
+        "From the clay of the ground",
+        "From the light of day"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 2, 7"
+      },
+      "cita": null,
+      "explica": "God formed man out of the clay of the ground.",
+      "verificada": true
+    },
+    {
+      "id": "q004",
+      "tema": "patriarcas",
+      "p": "What did God take to build the woman?",
+      "o": [
+        "A rib from the man",
+        "A handful of clay",
+        "A cloud"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 2, 22"
+      },
+      "cita": null,
+      "explica": "God built the woman from a rib taken from the man.",
+      "verificada": true
+    },
+    {
+      "id": "q005",
+      "tema": "patriarcas",
+      "p": "Who killed his brother Abel?",
+      "o": [
+        "Seth",
+        "Lamech",
+        "Cain"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 4, 8"
+      },
+      "cita": null,
+      "explica": "Cain killed his brother Abel.",
+      "verificada": true
+    },
+    {
+      "id": "q006",
+      "tema": "patriarcas",
+      "p": "What did the people want to build at Babel?",
+      "o": [
+        "A huge ship",
+        "A city with a tower",
+        "A golden temple"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 11, 4"
+      },
+      "cita": null,
+      "explica": "They wanted a city and a tower with its top in the sky.",
+      "verificada": true
+    },
+    {
+      "id": "q007",
+      "tema": "patriarcas",
+      "p": "How old was Abram when he left Haran?",
+      "o": [
+        "Forty",
+        "Seventy-five",
+        "One hundred"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 12, 4"
+      },
+      "cita": null,
+      "explica": "Abram was seventy-five years old.",
+      "verificada": true
+    },
+    {
+      "id": "q008",
+      "tema": "patriarcas",
+      "p": "What new name did Abram receive?",
+      "o": [
+        "Abraham",
+        "Isaac",
+        "Israel"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 17, 5"
+      },
+      "cita": null,
+      "explica": "God named him Abraham.",
+      "verificada": true
+    },
+    {
+      "id": "q009",
+      "tema": "patriarcas",
+      "p": "What did Abraham name the son Sarah bore him?",
+      "o": [
+        "Ishmael",
+        "Jacob",
+        "Isaac"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 21, 3"
+      },
+      "cita": null,
+      "explica": "Abraham named his son Isaac.",
+      "verificada": true
+    },
+    {
+      "id": "q010",
+      "tema": "patriarcas",
+      "p": "What name did Jacob receive after wrestling with God?",
+      "o": [
+        "Abraham",
+        "Moses",
+        "Israel"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 32, 29"
+      },
+      "cita": null,
+      "explica": "Jacob was renamed Israel.",
+      "verificada": true
+    },
+    {
+      "id": "q011",
+      "tema": "patriarcas",
+      "p": "For how many pieces of silver did his brothers sell Joseph?",
+      "o": [
+        "Thirty",
+        "Twenty",
+        "Ten"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 37, 28"
+      },
+      "cita": null,
+      "explica": "They sold him for twenty pieces of silver.",
+      "verificada": true
+    },
+    {
+      "id": "q012",
+      "tema": "patriarcas",
+      "p": "How many fat cows did Pharaoh see come up out of the Nile in his dream?",
+      "o": [
+        "Three",
+        "Twelve",
+        "Seven"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 41, 2"
+      },
+      "cita": null,
+      "explica": "They were seven sleek and fat cows.",
+      "verificada": true
+    },
+    {
+      "id": "q013",
+      "tema": "patriarcas",
+      "p": "What did Esau receive in exchange for his birthright?",
+      "o": [
+        "Bread and a lentil stew",
+        "A flock of sheep",
+        "A woolen cloak"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 25, 34"
+      },
+      "cita": null,
+      "explica": "Esau sold his birthright for bread and lentil stew.",
+      "verificada": true
+    },
+    {
+      "id": "q014",
+      "tema": "exodo",
+      "p": "What did Moses see burning without being consumed?",
+      "o": [
+        "A bush",
+        "A palm tree",
+        "A tent"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 3, 2"
+      },
+      "cita": null,
+      "explica": "Moses saw a bush burning without being consumed.",
+      "verificada": true
+    },
+    {
+      "id": "q015",
+      "tema": "exodo",
+      "p": "Who raised Moses as her own son?",
+      "o": [
+        "His sister Miriam",
+        "Pharaoh's daughter",
+        "A shepherdess of Midian"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 2, 10"
+      },
+      "cita": null,
+      "explica": "Pharaoh's daughter adopted him as her son.",
+      "verificada": true
+    },
+    {
+      "id": "q016",
+      "tema": "exodo",
+      "p": "What was the last plague to strike Egypt?",
+      "o": [
+        "The death of the firstborn",
+        "The frogs",
+        "The darkness"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 12, 29"
+      },
+      "cita": null,
+      "explica": "It was the death of the firstborn.",
+      "verificada": true
+    },
+    {
+      "id": "q017",
+      "tema": "exodo",
+      "p": "What did the Lord do to the sea so Israel could cross?",
+      "o": [
+        "Covered it with ice",
+        "Dried it up with a strong wind",
+        "Built a bridge"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 14, 21"
+      },
+      "cita": null,
+      "explica": "A strong east wind turned the sea into dry land.",
+      "verificada": true
+    },
+    {
+      "id": "q018",
+      "tema": "exodo",
+      "p": "What did the people call the food that fell from heaven in the desert?",
+      "o": [
+        "Golden bread",
+        "Honey of heaven",
+        "Manna"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 16, 31"
+      },
+      "cita": null,
+      "explica": "The house of Israel named it manna.",
+      "verificada": true
+    },
+    {
+      "id": "q019",
+      "tema": "exodo",
+      "p": "Whom does the fourth commandment tell us to honor?",
+      "o": [
+        "Your father and mother",
+        "Your teachers",
+        "The kings"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 20, 12"
+      },
+      "cita": null,
+      "explica": "Honor your father and your mother.",
+      "verificada": true
+    },
+    {
+      "id": "q020",
+      "tema": "exodo",
+      "p": "What idol did the people make while Moses was on the mountain?",
+      "o": [
+        "A molten calf",
+        "A stone lion",
+        "A wooden eagle"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 32, 4"
+      },
+      "cita": null,
+      "explica": "They made a molten calf.",
+      "verificada": true
+    },
+    {
+      "id": "q021",
+      "tema": "exodo",
+      "p": "Which animal spoke to Balaam?",
+      "o": [
+        "A camel",
+        "A dog",
+        "His donkey"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Números 22, 28"
+      },
+      "cita": null,
+      "explica": "The Lord opened the mouth of the donkey.",
+      "verificada": true
+    },
+    {
+      "id": "q022",
+      "tema": "exodo",
+      "p": "How does the Book of Deuteronomy command us to love God?",
+      "o": [
+        "Only with offerings and sacrifices",
+        "Only with words",
+        "With all your heart, soul, and strength"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Deuteronomio 6, 5"
+      },
+      "cita": null,
+      "explica": "You shall love the Lord with all your heart, soul, and strength.",
+      "verificada": true
+    },
+    {
+      "id": "q023",
+      "tema": "historia",
+      "p": "What happened to the walls of Jericho?",
+      "o": [
+        "They filled with water",
+        "They collapsed",
+        "They were covered with fog"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Josué 6, 20"
+      },
+      "cita": null,
+      "explica": "The walls of Jericho collapsed.",
+      "verificada": true
+    },
+    {
+      "id": "q024",
+      "tema": "historia",
+      "p": "What was Samson never to cut, as one consecrated to God?",
+      "o": [
+        "His hair",
+        "His nails",
+        "His beard"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jueces 16, 17"
+      },
+      "cita": null,
+      "explica": "He was consecrated to God: no razor had touched his head.",
+      "verificada": true
+    },
+    {
+      "id": "q025",
+      "tema": "historia",
+      "p": "To whom did Ruth say: \"Your people shall be my people\"?",
+      "o": [
+        "Boaz",
+        "Orpah",
+        "Naomi"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Rut 1, 16"
+      },
+      "cita": null,
+      "explica": "Ruth said it to her mother-in-law Naomi.",
+      "verificada": true
+    },
+    {
+      "id": "q026",
+      "tema": "historia",
+      "p": "Who answered the Lord: \"Speak, for your servant is listening\"?",
+      "o": [
+        "Eli",
+        "Samuel",
+        "David"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Samuel 3, 10"
+      },
+      "cita": null,
+      "explica": "Samuel answered the Lord's call.",
+      "verificada": true
+    },
+    {
+      "id": "q027",
+      "tema": "historia",
+      "p": "With what did David strike down the giant Goliath?",
+      "o": [
+        "A stone from his sling",
+        "A sword",
+        "A spear"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Samuel 17, 49"
+      },
+      "cita": null,
+      "explica": "David struck him with a stone from his sling.",
+      "verificada": true
+    },
+    {
+      "id": "q028",
+      "tema": "historia",
+      "p": "Who anointed David in the midst of his brothers?",
+      "o": [
+        "Samuel",
+        "Nathan",
+        "Elijah"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Samuel 16, 13"
+      },
+      "cita": null,
+      "explica": "Samuel took the horn of oil and anointed David.",
+      "verificada": true
+    },
+    {
+      "id": "q029",
+      "tema": "historia",
+      "p": "Which city did David capture and make his capital?",
+      "o": [
+        "Bethlehem",
+        "Hebron",
+        "Jerusalem"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "2 Samuel 5, 6-9"
+      },
+      "cita": null,
+      "explica": "David captured the stronghold of Zion: the city of David.",
+      "verificada": true
+    },
+    {
+      "id": "q030",
+      "tema": "historia",
+      "p": "What did Solomon ask of God to govern his people?",
+      "o": [
+        "An understanding heart to judge",
+        "A long life",
+        "Great riches"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Reyes 3, 9-11"
+      },
+      "cita": null,
+      "explica": "He asked for understanding to know what is right.",
+      "verificada": true
+    },
+    {
+      "id": "q031",
+      "tema": "historia",
+      "p": "What fell from heaven on the offering when Elijah prayed on Carmel?",
+      "o": [
+        "Hail",
+        "Fire",
+        "Manna"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Reyes 18, 38"
+      },
+      "cita": null,
+      "explica": "The fire of the Lord came down and consumed the offering.",
+      "verificada": true
+    },
+    {
+      "id": "q032",
+      "tema": "historia",
+      "p": "Which birds brought bread and meat to the prophet Elijah?",
+      "o": [
+        "Doves",
+        "Eagles",
+        "Ravens"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Reyes 17, 6"
+      },
+      "cita": null,
+      "explica": "Ravens brought him bread and meat.",
+      "verificada": true
+    },
+    {
+      "id": "q033",
+      "tema": "historia",
+      "p": "Who took Esther as his own daughter when her parents died?",
+      "o": [
+        "Haman",
+        "Mordecai",
+        "Ahasuerus"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Ester 2, 7"
+      },
+      "cita": null,
+      "explica": "Mordecai took her as his own daughter.",
+      "verificada": true
+    },
+    {
+      "id": "q034",
+      "tema": "historia",
+      "p": "What name did the angel who accompanied Tobiah reveal?",
+      "o": [
+        "Raphael",
+        "Gabriel",
+        "Michael"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Tobías 12, 15"
+      },
+      "cita": null,
+      "explica": "The angel said: \"I am Raphael.\"",
+      "verificada": true
+    },
+    {
+      "id": "q035",
+      "tema": "profetas",
+      "p": "Where was Daniel thrown for praying to his God?",
+      "o": [
+        "Into a fiery furnace",
+        "Into a den of lions",
+        "Into a dry cistern"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Daniel 6, 17"
+      },
+      "cita": null,
+      "explica": "He was thrown into the lions' den.",
+      "verificada": true
+    },
+    {
+      "id": "q036",
+      "tema": "profetas",
+      "p": "Where were Shadrach, Meshach, and Abednego thrown?",
+      "o": [
+        "Into a den of lions",
+        "Into a fiery furnace",
+        "Into the sea"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Daniel 3, 20"
+      },
+      "cita": null,
+      "explica": "They were thrown into the white-hot furnace.",
+      "verificada": true
+    },
+    {
+      "id": "q037",
+      "tema": "profetas",
+      "p": "What swallowed Jonah?",
+      "o": [
+        "A blue whale",
+        "A crocodile",
+        "A large fish"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jonás 2, 1"
+      },
+      "cita": null,
+      "explica": "The Lord sent a large fish that swallowed Jonah.",
+      "verificada": true
+    },
+    {
+      "id": "q038",
+      "tema": "profetas",
+      "p": "To which city did God send Jonah to preach?",
+      "o": [
+        "Babylon",
+        "Jericho",
+        "Nineveh"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jonás 1, 2"
+      },
+      "cita": null,
+      "explica": "God sent him to the great city of Nineveh.",
+      "verificada": true
+    },
+    {
+      "id": "q039",
+      "tema": "profetas",
+      "p": "What name will the son announced by Isaiah bear?",
+      "o": [
+        "Joshua",
+        "Immanuel",
+        "Samuel"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Isaías 7, 14"
+      },
+      "cita": null,
+      "explica": "Isaiah announces that he will be named Immanuel.",
+      "verificada": true
+    },
+    {
+      "id": "q040",
+      "tema": "profetas",
+      "p": "Who sang \"Holy, holy, holy\" in Isaiah's vision?",
+      "o": [
+        "The shepherds",
+        "The seraphim",
+        "The Levites"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Isaías 6, 2-3"
+      },
+      "cita": null,
+      "explica": "The seraphim proclaimed the holiness of God.",
+      "verificada": true
+    },
+    {
+      "id": "q041",
+      "tema": "profetas",
+      "p": "When does the Lord say he knew Jeremiah?",
+      "o": [
+        "When he was made king",
+        "When he arrived in Egypt",
+        "Before he formed him in the womb"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jeremías 1, 5"
+      },
+      "cita": null,
+      "explica": "The Lord knew him before forming him in the womb.",
+      "verificada": true
+    },
+    {
+      "id": "q042",
+      "tema": "profetas",
+      "p": "What did Ezekiel see in the valley?",
+      "o": [
+        "Dry bones",
+        "Flocks of sheep",
+        "A city in flames"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Ezequiel 37, 1-2"
+      },
+      "cita": null,
+      "explica": "The valley was filled with bones.",
+      "verificada": true
+    },
+    {
+      "id": "q043",
+      "tema": "profetas",
+      "p": "What was the prophet Amos's occupation?",
+      "o": [
+        "He was a priest of the temple",
+        "He was a shepherd and tended sycamores",
+        "He was a soldier"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Amós 7, 14"
+      },
+      "cita": null,
+      "explica": "Amos says he was a shepherd and a dresser of sycamores.",
+      "verificada": true
+    },
+    {
+      "id": "q044",
+      "tema": "profetas",
+      "p": "Which town does Micah announce as the origin of Israel's future ruler?",
+      "o": [
+        "Bethlehem",
+        "Nazareth",
+        "Jericho"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Miqueas 5, 1"
+      },
+      "cita": null,
+      "explica": "Micah announces that he will come from Bethlehem.",
+      "verificada": true
+    },
+    {
+      "id": "q045",
+      "tema": "profetas",
+      "p": "On what animal does the humble king announced by Zechariah arrive?",
+      "o": [
+        "On a donkey",
+        "On a war horse",
+        "On a camel"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Zacarías 9, 9"
+      },
+      "cita": null,
+      "explica": "The king comes riding on a donkey.",
+      "verificada": true
+    },
+    {
+      "id": "q046",
+      "tema": "sabiduria",
+      "p": "What is the Lord to the psalmist in Psalm 23?",
+      "o": [
+        "His teacher",
+        "His shepherd",
+        "His warrior"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Salmos 23, 1"
+      },
+      "cita": null,
+      "explica": "The Lord is my shepherd; there is nothing I lack.",
+      "verificada": true
+    },
+    {
+      "id": "q047",
+      "tema": "sabiduria",
+      "p": "Who should praise the Lord, according to the last psalm?",
+      "o": [
+        "Everything that has breath",
+        "Only the priests",
+        "Only the kings"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Salmos 150, 6"
+      },
+      "cita": null,
+      "explica": "Let everything that has breath praise the Lord.",
+      "verificada": true
+    },
+    {
+      "id": "q048",
+      "tema": "sabiduria",
+      "p": "What is the beginning of knowledge, according to Proverbs?",
+      "o": [
+        "The fear of the Lord",
+        "Wealth",
+        "Strength"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Proverbios 1, 7"
+      },
+      "cita": null,
+      "explica": "Fear of the Lord is the beginning of knowledge.",
+      "verificada": true
+    },
+    {
+      "id": "q049",
+      "tema": "sabiduria",
+      "p": "What is there for everything under heaven, according to Ecclesiastes?",
+      "o": [
+        "A price",
+        "An appointed time",
+        "A boundary"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Eclesiastés 3, 1"
+      },
+      "cita": null,
+      "explica": "There is an appointed time for everything.",
+      "verificada": true
+    },
+    {
+      "id": "q050",
+      "tema": "sabiduria",
+      "p": "Who said: \"The Lord gave, and the Lord has taken away\"?",
+      "o": [
+        "Moses",
+        "Solomon",
+        "Job"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Job 1, 21"
+      },
+      "cita": null,
+      "explica": "Job blessed God in the midst of his trial.",
+      "verificada": true
+    },
+    {
+      "id": "q051",
+      "tema": "vida de Jesús",
+      "p": "To which town of Galilee was the angel Gabriel sent?",
+      "o": [
+        "Capernaum",
+        "Cana",
+        "Nazareth"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 1, 26"
+      },
+      "cita": null,
+      "explica": "Gabriel was sent to Nazareth.",
+      "verificada": true
+    },
+    {
+      "id": "q052",
+      "tema": "vida de Jesús",
+      "p": "What name was Mary to give the son announced by the angel?",
+      "o": [
+        "John",
+        "Jesus",
+        "Emmanuel"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 1, 31"
+      },
+      "cita": null,
+      "explica": "The angel told her to name him Jesus.",
+      "verificada": true
+    },
+    {
+      "id": "q053",
+      "tema": "vida de Jesús",
+      "p": "In which town was Jesus born?",
+      "o": [
+        "Nazareth",
+        "Bethlehem",
+        "Jerusalem"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 2, 4-7"
+      },
+      "cita": null,
+      "explica": "Joseph and Mary went to Bethlehem, where Jesus was born.",
+      "verificada": true
+    },
+    {
+      "id": "q054",
+      "tema": "vida de Jesús",
+      "p": "To whom was the birth of Jesus first announced?",
+      "o": [
+        "To some priests",
+        "To some soldiers",
+        "To some shepherds"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 2, 8-11"
+      },
+      "cita": null,
+      "explica": "The angel appeared to shepherds.",
+      "verificada": true
+    },
+    {
+      "id": "q055",
+      "tema": "vida de Jesús",
+      "p": "Who came from the East to Jerusalem looking for the king of the Jews?",
+      "o": [
+        "Fishermen",
+        "Soldiers",
+        "Magi"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 2, 1"
+      },
+      "cita": null,
+      "explica": "Magi from the East arrived.",
+      "verificada": true
+    },
+    {
+      "id": "q056",
+      "tema": "vida de Jesús",
+      "p": "To which country did Joseph flee with Mary and the child?",
+      "o": [
+        "Syria",
+        "Greece",
+        "Egypt"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 2, 14"
+      },
+      "cita": null,
+      "explica": "They fled to Egypt.",
+      "verificada": true
+    },
+    {
+      "id": "q057",
+      "tema": "vida de Jesús",
+      "p": "How old was Jesus when he stayed behind in the Temple?",
+      "o": [
+        "Twelve",
+        "Eight",
+        "Fifteen"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 2, 42"
+      },
+      "cita": null,
+      "explica": "Jesus was twelve years old.",
+      "verificada": true
+    },
+    {
+      "id": "q058",
+      "tema": "vida de Jesús",
+      "p": "Who baptized Jesus in the Jordan?",
+      "o": [
+        "John the Baptist",
+        "Peter",
+        "James"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 3, 13"
+      },
+      "cita": null,
+      "explica": "Jesus was baptized by John.",
+      "verificada": true
+    },
+    {
+      "id": "q059",
+      "tema": "vida de Jesús",
+      "p": "How many days did Jesus fast in the desert?",
+      "o": [
+        "Seven",
+        "Three",
+        "Forty"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 4, 2"
+      },
+      "cita": null,
+      "explica": "He fasted for forty days and forty nights.",
+      "verificada": true
+    },
+    {
+      "id": "q060",
+      "tema": "vida de Jesús",
+      "p": "What was the occupation of Simon and Andrew when Jesus called them?",
+      "o": [
+        "Fishermen",
+        "Shepherds",
+        "Tax collectors"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 4, 18"
+      },
+      "cita": null,
+      "explica": "They were fishermen casting a net into the sea.",
+      "verificada": true
+    },
+    {
+      "id": "q061",
+      "tema": "vida de Jesús",
+      "p": "How many disciples did Jesus choose to send out as apostles?",
+      "o": [
+        "Seven",
+        "Twelve",
+        "Four"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 10, 1"
+      },
+      "cita": null,
+      "explica": "Jesus summoned his twelve disciples.",
+      "verificada": true
+    },
+    {
+      "id": "q062",
+      "tema": "vida de Jesús",
+      "p": "Into what did Jesus turn the water at the wedding at Cana?",
+      "o": [
+        "Milk",
+        "Wine",
+        "Oil"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 2, 9"
+      },
+      "cita": null,
+      "explica": "The water had become wine.",
+      "verificada": true
+    },
+    {
+      "id": "q063",
+      "tema": "vida de Jesús",
+      "p": "Whom did Jesus raise by calling him out of the tomb?",
+      "o": [
+        "Lazarus",
+        "Jairus",
+        "Nicodemus"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 11, 43"
+      },
+      "cita": null,
+      "explica": "Jesus cried out: \"Lazarus, come out!\"",
+      "verificada": true
+    },
+    {
+      "id": "q064",
+      "tema": "vida de Jesús",
+      "p": "What did Jesus do to reach the disciples' boat?",
+      "o": [
+        "Swam to them",
+        "Walked on the water",
+        "Crossed in another boat"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 14, 25"
+      },
+      "cita": null,
+      "explica": "Jesus came toward them walking on the sea.",
+      "verificada": true
+    },
+    {
+      "id": "q065",
+      "tema": "vida de Jesús",
+      "p": "How many loaves and fish did the disciples have before feeding the five thousand men?",
+      "o": [
+        "Three loaves and five fish",
+        "Five loaves and two fish",
+        "Twelve loaves and four fish"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 14, 17-21"
+      },
+      "cita": null,
+      "explica": "They had five loaves and two fish.",
+      "verificada": true
+    },
+    {
+      "id": "q066",
+      "tema": "vida de Jesús",
+      "p": "What did Zacchaeus do in order to see Jesus?",
+      "o": [
+        "He hid in a house",
+        "He asked a soldier for help",
+        "He climbed a tree"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 19, 4"
+      },
+      "cita": null,
+      "explica": "Zacchaeus ran ahead and climbed a sycamore tree.",
+      "verificada": true
+    },
+    {
+      "id": "q067",
+      "tema": "vida de Jesús",
+      "p": "How did they get the paralytic down to Jesus?",
+      "o": [
+        "Through a window",
+        "Through a back door",
+        "Through the roof"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Marcos 2, 4"
+      },
+      "cita": null,
+      "explica": "They opened the roof and lowered the mat.",
+      "verificada": true
+    },
+    {
+      "id": "q068",
+      "tema": "vida de Jesús",
+      "p": "What did Jesus do during the storm on the lake?",
+      "o": [
+        "He calmed the wind and the sea",
+        "He told them to row harder",
+        "He ordered a return to shore"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Marcos 4, 39"
+      },
+      "cita": null,
+      "explica": "He rebuked the wind and there was a great calm.",
+      "verificada": true
+    },
+    {
+      "id": "q069",
+      "tema": "vida de Jesús",
+      "p": "Whom did Jesus take up the mountain of the Transfiguration?",
+      "o": [
+        "Andrew, Philip, and Thomas",
+        "Matthew, Judas, and Simon",
+        "Peter, James, and John"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 17, 1"
+      },
+      "cita": null,
+      "explica": "He took Peter, James, and his brother John.",
+      "verificada": true
+    },
+    {
+      "id": "q070",
+      "tema": "vida de Jesús",
+      "p": "What did Jesus take in his hands and bless during the Last Supper?",
+      "o": [
+        "Fish",
+        "Oil",
+        "Bread"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 26, 26"
+      },
+      "cita": null,
+      "explica": "Jesus took bread, blessed it, and broke it.",
+      "verificada": true
+    },
+    {
+      "id": "q071",
+      "tema": "vida de Jesús",
+      "p": "For how many pieces of silver did Judas hand Jesus over?",
+      "o": [
+        "Twenty",
+        "One hundred",
+        "Thirty"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 26, 15"
+      },
+      "cita": null,
+      "explica": "They paid him thirty pieces of silver.",
+      "verificada": true
+    },
+    {
+      "id": "q072",
+      "tema": "vida de Jesús",
+      "p": "What was heard after Peter denied Jesus for the third time?",
+      "o": [
+        "A trumpet sounded",
+        "Thunder rumbled",
+        "A cock crowed"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 26, 74"
+      },
+      "cita": null,
+      "explica": "Immediately a cock crowed.",
+      "verificada": true
+    },
+    {
+      "id": "q073",
+      "tema": "vida de Jesús",
+      "p": "What was the place where Jesus was crucified called?",
+      "o": [
+        "Gethsemane",
+        "Bethany",
+        "Golgotha (the Skull)"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 19, 17"
+      },
+      "cita": null,
+      "explica": "He went out to the place called Golgotha.",
+      "verificada": true
+    },
+    {
+      "id": "q074",
+      "tema": "vida de Jesús",
+      "p": "Who stood by the cross of Jesus along with the beloved disciple?",
+      "o": [
+        "His mother, Mary",
+        "Martha",
+        "Anna"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 19, 25-26"
+      },
+      "cita": null,
+      "explica": "His mother stood by the cross.",
+      "verificada": true
+    },
+    {
+      "id": "q075",
+      "tema": "vida de Jesús",
+      "p": "Whom did the risen Jesus call by name at the tomb?",
+      "o": [
+        "Peter",
+        "Mary Magdalene",
+        "Thomas"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 20, 1-18"
+      },
+      "cita": null,
+      "explica": "Jesus called her by name: \"Mary!\"",
+      "verificada": true
+    },
+    {
+      "id": "q076",
+      "tema": "vida de Jesús",
+      "p": "Which disciple doubted until he saw the wounds of the risen Lord?",
+      "o": [
+        "Philip",
+        "Thomas",
+        "Bartholomew"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 20, 27"
+      },
+      "cita": null,
+      "explica": "Jesus invited Thomas to touch his hands and his side.",
+      "verificada": true
+    },
+    {
+      "id": "q077",
+      "tema": "vida de Jesús",
+      "p": "To which village were the two disciples going when they met the risen Jesus?",
+      "o": [
+        "Bethany",
+        "Jericho",
+        "Emmaus"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 24, 13"
+      },
+      "cita": null,
+      "explica": "They were going to a village called Emmaus.",
+      "verificada": true
+    },
+    {
+      "id": "q078",
+      "tema": "vida de Jesús",
+      "p": "In whose name did Jesus command that all nations be baptized?",
+      "o": [
+        "The Father, the Son, and the Holy Spirit",
+        "Moses and the prophets",
+        "The apostles"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 28, 19"
+      },
+      "cita": null,
+      "explica": "Baptize them in the name of the Father, and of the Son, and of the Holy Spirit.",
+      "verificada": true
+    },
+    {
+      "id": "q079",
+      "tema": "vida de Jesús",
+      "p": "Whom did God give out of love for the world, according to John 3?",
+      "o": [
+        "An angel",
+        "His only Son",
+        "A prophet"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 3, 16"
+      },
+      "cita": null,
+      "explica": "God gave his only Son.",
+      "verificada": true
+    },
+    {
+      "id": "q080",
+      "tema": "vida de Jesús",
+      "p": "What does the Gospel of John call the one who was in the beginning?",
+      "o": [
+        "The Thunder",
+        "The Mountain",
+        "The Word"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 1, 1"
+      },
+      "cita": null,
+      "explica": "In the beginning was the Word.",
+      "verificada": true
+    },
+    {
+      "id": "q081",
+      "tema": "parábolas",
+      "p": "What animals did the younger son tend in the far country?",
+      "o": [
+        "Sheep",
+        "Pigs",
+        "Camels"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 15, 15"
+      },
+      "cita": null,
+      "explica": "He was sent to tend pigs.",
+      "verificada": true
+    },
+    {
+      "id": "q082",
+      "tema": "parábolas",
+      "p": "Who stopped to help the wounded man on the road?",
+      "o": [
+        "A Samaritan",
+        "A priest",
+        "A Levite"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 10, 33"
+      },
+      "cita": null,
+      "explica": "A Samaritan saw him and was moved with compassion.",
+      "verificada": true
+    },
+    {
+      "id": "q083",
+      "tema": "parábolas",
+      "p": "At most, how much fruit did the good soil of the parable of the sower yield?",
+      "o": [
+        "A hundredfold",
+        "A thousandfold",
+        "Twentyfold"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 13, 8"
+      },
+      "cita": null,
+      "explica": "It produced fruit: a hundred, or sixty, or thirty.",
+      "verificada": true
+    },
+    {
+      "id": "q084",
+      "tema": "parábolas",
+      "p": "To what seed does Jesus compare the kingdom of heaven?",
+      "o": [
+        "A mustard seed",
+        "A grain of wheat",
+        "A grape seed"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 13, 31"
+      },
+      "cita": null,
+      "explica": "The kingdom of heaven is like a mustard seed.",
+      "verificada": true
+    },
+    {
+      "id": "q085",
+      "tema": "parábolas",
+      "p": "How many sheep did the shepherd have who went looking for the lost one?",
+      "o": [
+        "One hundred",
+        "Twelve",
+        "One thousand"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 15, 4"
+      },
+      "cita": null,
+      "explica": "The shepherd had a hundred sheep.",
+      "verificada": true
+    },
+    {
+      "id": "q086",
+      "tema": "parábolas",
+      "p": "What did the foolish virgins of the parable of the ten virgins not bring with them?",
+      "o": [
+        "Oil for their lamps",
+        "A jar of water",
+        "A festive garment"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 25, 3"
+      },
+      "cita": null,
+      "explica": "They brought no oil with them.",
+      "verificada": true
+    },
+    {
+      "id": "q087",
+      "tema": "parábolas",
+      "p": "How many talents did the master give to the first servant?",
+      "o": [
+        "Five",
+        "Ten",
+        "One"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 25, 15"
+      },
+      "cita": null,
+      "explica": "To one he gave five talents.",
+      "verificada": true
+    },
+    {
+      "id": "q088",
+      "tema": "parábolas",
+      "p": "On what did the wise man build his house?",
+      "o": [
+        "On rock",
+        "On sand",
+        "On a mound of earth"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 7, 24"
+      },
+      "cita": null,
+      "explica": "The wise man built his house on rock.",
+      "verificada": true
+    },
+    {
+      "id": "q089",
+      "tema": "parábolas",
+      "p": "Who went up to the Temple to pray in Jesus' parable?",
+      "o": [
+        "A Pharisee and a tax collector",
+        "A priest and a Levite",
+        "Two scribes"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 18, 10"
+      },
+      "cita": null,
+      "explica": "A Pharisee and a tax collector went up to pray.",
+      "verificada": true
+    },
+    {
+      "id": "q090",
+      "tema": "enseñanzas de Jesús",
+      "p": "Who will see God, according to the Beatitudes?",
+      "o": [
+        "The clean of heart",
+        "Those who speak most",
+        "Those who own most"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 5, 8"
+      },
+      "cita": null,
+      "explica": "Blessed are the clean of heart, for they will see God.",
+      "verificada": true
+    },
+    {
+      "id": "q091",
+      "tema": "hechos",
+      "p": "How did the tongues that rested on the apostles at Pentecost appear?",
+      "o": [
+        "As of water",
+        "As of fire",
+        "As of white light"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 2, 3"
+      },
+      "cita": null,
+      "explica": "Tongues as of fire appeared.",
+      "verificada": true
+    },
+    {
+      "id": "q092",
+      "tema": "hechos",
+      "p": "Near which city did Jesus appear to Saul?",
+      "o": [
+        "Rome",
+        "Athens",
+        "Damascus"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 9, 3"
+      },
+      "cita": null,
+      "explica": "It was near Damascus.",
+      "verificada": true
+    },
+    {
+      "id": "q093",
+      "tema": "hechos",
+      "p": "Who was stoned and is regarded as the first Christian martyr?",
+      "o": [
+        "James",
+        "Stephen",
+        "Barnabas"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 7, 59"
+      },
+      "cita": null,
+      "explica": "Stephen prayed as they stoned him.",
+      "verificada": true
+    },
+    {
+      "id": "q094",
+      "tema": "hechos",
+      "p": "In which city were the disciples first called \"Christians\"?",
+      "o": [
+        "In Jerusalem",
+        "In Antioch",
+        "In Corinth"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 11, 26"
+      },
+      "cita": null,
+      "explica": "In Antioch the disciples were first called Christians.",
+      "verificada": true
+    },
+    {
+      "id": "q095",
+      "tema": "cartas",
+      "p": "Which is the greatest of the three, according to 1 Corinthians 13?",
+      "o": [
+        "Faith",
+        "Love",
+        "Hope"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Corintios 13, 13"
+      },
+      "cita": null,
+      "explica": "Faith, hope, and love remain; the greatest of these is love.",
+      "verificada": true
+    },
+    {
+      "id": "q096",
+      "tema": "cartas",
+      "p": "Which of these is a fruit of the Spirit, according to Saint Paul?",
+      "o": [
+        "Envy",
+        "Peace",
+        "Anger"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Gálatas 5, 22"
+      },
+      "cita": null,
+      "explica": "The fruit of the Spirit includes love, joy, and peace.",
+      "verificada": true
+    },
+    {
+      "id": "q097",
+      "tema": "cartas",
+      "p": "What does Saint Paul ask the Philippians to do always in the Lord?",
+      "o": [
+        "Fast",
+        "Rejoice",
+        "Keep silent"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Filipenses 4, 4"
+      },
+      "cita": null,
+      "explica": "Rejoice in the Lord always.",
+      "verificada": true
+    },
+    {
+      "id": "q098",
+      "tema": "cartas",
+      "p": "What is \"evidence of things not seen,\" according to the Letter to the Hebrews?",
+      "o": [
+        "Wealth",
+        "The law",
+        "Faith"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hebreos 11, 1"
+      },
+      "cita": null,
+      "explica": "Faith is evidence of things not seen.",
+      "verificada": true
+    },
+    {
+      "id": "q099",
+      "tema": "cartas",
+      "p": "How is faith without works, according to the Letter of James?",
+      "o": [
+        "Asleep",
+        "Hidden",
+        "Dead"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Santiago 2, 26"
+      },
+      "cita": null,
+      "explica": "Faith without works is dead.",
+      "verificada": true
+    },
+    {
+      "id": "q100",
+      "tema": "cartas",
+      "p": "What is God, according to the first letter of Saint John?",
+      "o": [
+        "Silence",
+        "Love",
+        "Time"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Juan 4, 8"
+      },
+      "cita": null,
+      "explica": "God is love.",
+      "verificada": true
+    },
+    {
+      "id": "q101",
+      "tema": "cartas",
+      "p": "To what animal does Saint Peter compare the devil?",
+      "o": [
+        "A serpent",
+        "A wolf",
+        "A roaring lion"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Pedro 5, 8"
+      },
+      "cita": null,
+      "explica": "He prowls like a roaring lion looking for someone to devour.",
+      "verificada": true
+    },
+    {
+      "id": "q102",
+      "tema": "apocalipsis",
+      "p": "Which two Greek letters does the Lord claim for himself in Revelation?",
+      "o": [
+        "Beta and Gamma",
+        "Sigma and Delta",
+        "Alpha and Omega"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 1, 8"
+      },
+      "cita": null,
+      "explica": "The Lord God says: \"I am the Alpha and the Omega.\"",
+      "verificada": true
+    },
+    {
+      "id": "q103",
+      "tema": "apocalipsis",
+      "p": "What city did John see coming down out of heaven from God?",
+      "o": [
+        "Nazareth",
+        "Babylon",
+        "The new Jerusalem"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 21, 2"
+      },
+      "cita": null,
+      "explica": "He saw the holy city, a new Jerusalem.",
+      "verificada": true
+    },
+    {
+      "id": "q104",
+      "tema": "apocalipsis",
+      "p": "What will God wipe from the eyes of his people in the new Jerusalem?",
+      "o": [
+        "All dust",
+        "Every tear",
+        "All sweat"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 21, 4"
+      },
+      "cita": null,
+      "explica": "God will wipe every tear from their eyes.",
+      "verificada": true
+    },
+    {
+      "id": "q105",
+      "tema": "apocalipsis",
+      "p": "Where does Jesus say he is knocking in Revelation?",
+      "o": [
+        "At the window",
+        "On the road",
+        "At the door"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 3, 20"
+      },
+      "cita": null,
+      "explica": "Jesus says: \"Behold, I stand at the door and knock.\"",
+      "verificada": true
+    }
+  ]
+}

@@ -1,0 +1,1896 @@
+{
+  "v": 1,
+  "idioma": "es",
+  "preguntas": [
+    {
+      "id": "q001",
+      "tema": "patriarcas",
+      "p": "¿Qué mandó Dios construir a Noé?",
+      "o": [
+        "Un arca",
+        "Una torre",
+        "Un templo"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 6, 14-16"
+      },
+      "cita": null,
+      "explica": "Dios le pide a Noé un arca.",
+      "verificada": true
+    },
+    {
+      "id": "q002",
+      "tema": "patriarcas",
+      "p": "¿Cuánto tiempo llovió sobre la tierra durante el diluvio?",
+      "o": [
+        "Cuarenta días y cuarenta noches",
+        "Siete días y siete noches",
+        "Cien días y cien noches"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 7, 12"
+      },
+      "cita": null,
+      "explica": "Llovió cuarenta días y cuarenta noches.",
+      "verificada": true
+    },
+    {
+      "id": "q003",
+      "tema": "patriarcas",
+      "p": "¿De qué formó Dios al hombre?",
+      "o": [
+        "De las aguas del mar",
+        "Del polvo de la tierra",
+        "De la luz del día"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 2, 7"
+      },
+      "cita": null,
+      "explica": "Dios formó al hombre del polvo.",
+      "verificada": true
+    },
+    {
+      "id": "q004",
+      "tema": "patriarcas",
+      "p": "¿De qué tomó Dios para formar a la mujer?",
+      "o": [
+        "De una costilla del hombre",
+        "De un puñado de barro",
+        "De una nube"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 2, 22"
+      },
+      "cita": null,
+      "explica": "Dios formó a la mujer de una costilla del hombre.",
+      "verificada": true
+    },
+    {
+      "id": "q005",
+      "tema": "patriarcas",
+      "p": "¿Quién mató a su hermano Abel?",
+      "o": [
+        "Set",
+        "Lamec",
+        "Caín"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 4, 8"
+      },
+      "cita": null,
+      "explica": "Caín mató a su hermano Abel.",
+      "verificada": true
+    },
+    {
+      "id": "q006",
+      "tema": "patriarcas",
+      "p": "¿Qué querían construir los hombres en Babel?",
+      "o": [
+        "Un barco enorme",
+        "Una ciudad con una torre",
+        "Un templo de oro"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 11, 4"
+      },
+      "cita": null,
+      "explica": "Querían una ciudad y una torre que llegara al cielo.",
+      "verificada": true
+    },
+    {
+      "id": "q007",
+      "tema": "patriarcas",
+      "p": "¿Cuántos años tenía Abram cuando salió de Jarán?",
+      "o": [
+        "Cuarenta",
+        "Setenta y cinco",
+        "Cien"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 12, 4"
+      },
+      "cita": null,
+      "explica": "Abram tenía setenta y cinco años.",
+      "verificada": true
+    },
+    {
+      "id": "q008",
+      "tema": "patriarcas",
+      "p": "¿Qué nuevo nombre recibió Abram?",
+      "o": [
+        "Abrahán",
+        "Isaac",
+        "Israel"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 17, 5"
+      },
+      "cita": null,
+      "explica": "Dios lo llamó Abrahán.",
+      "verificada": true
+    },
+    {
+      "id": "q009",
+      "tema": "patriarcas",
+      "p": "¿Cómo llamó Abrahán al hijo que le dio Sara?",
+      "o": [
+        "Ismael",
+        "Jacob",
+        "Isaac"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 21, 3"
+      },
+      "cita": null,
+      "explica": "Abrahán llamó Isaac a su hijo.",
+      "verificada": true
+    },
+    {
+      "id": "q010",
+      "tema": "patriarcas",
+      "p": "¿Qué nombre recibió Jacob después de luchar con Dios?",
+      "o": [
+        "Abrahán",
+        "Moisés",
+        "Israel"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 32, 29"
+      },
+      "cita": null,
+      "explica": "Jacob pasó a llamarse Israel.",
+      "verificada": true
+    },
+    {
+      "id": "q011",
+      "tema": "patriarcas",
+      "p": "¿Por cuántas monedas de plata vendieron a José sus hermanos?",
+      "o": [
+        "Treinta",
+        "Veinte",
+        "Diez"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 37, 28"
+      },
+      "cita": null,
+      "explica": "Lo vendieron por veinte monedas de plata.",
+      "verificada": true
+    },
+    {
+      "id": "q012",
+      "tema": "patriarcas",
+      "p": "¿Cuántas vacas gordas vio el faraón salir del Nilo en su sueño?",
+      "o": [
+        "Tres",
+        "Doce",
+        "Siete"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 41, 2"
+      },
+      "cita": null,
+      "explica": "Eran siete vacas hermosas y gordas.",
+      "verificada": true
+    },
+    {
+      "id": "q013",
+      "tema": "patriarcas",
+      "p": "¿Qué recibió Esaú a cambio de su derecho de primogénito?",
+      "o": [
+        "Pan y un guiso de lentejas",
+        "Un rebaño de ovejas",
+        "Un manto de lana"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Génesis 25, 34"
+      },
+      "cita": null,
+      "explica": "Esaú vendió su primogenitura por pan y guiso de lentejas.",
+      "verificada": true
+    },
+    {
+      "id": "q014",
+      "tema": "exodo",
+      "p": "¿Qué vio arder Moisés sin consumirse?",
+      "o": [
+        "Una zarza",
+        "Una palmera",
+        "Una tienda"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 3, 2"
+      },
+      "cita": null,
+      "explica": "Moisés vio una zarza que ardía sin consumirse.",
+      "verificada": true
+    },
+    {
+      "id": "q015",
+      "tema": "exodo",
+      "p": "¿Quién crió a Moisés como si fuera su hijo?",
+      "o": [
+        "Su hermana Miriam",
+        "La hija del faraón",
+        "Una pastora de Madián"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 2, 10"
+      },
+      "cita": null,
+      "explica": "La hija del faraón lo adoptó como hijo.",
+      "verificada": true
+    },
+    {
+      "id": "q016",
+      "tema": "exodo",
+      "p": "¿Cuál fue la última plaga que cayó sobre Egipto?",
+      "o": [
+        "La muerte de los primogénitos",
+        "Las ranas",
+        "La oscuridad"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 12, 29"
+      },
+      "cita": null,
+      "explica": "Fue la muerte de los primogénitos.",
+      "verificada": true
+    },
+    {
+      "id": "q017",
+      "tema": "exodo",
+      "p": "¿Qué hizo el Señor con el mar para que Israel pasara?",
+      "o": [
+        "Lo cubrió de hielo",
+        "Lo secó con un viento fuerte",
+        "Construyó un puente"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 14, 21"
+      },
+      "cita": null,
+      "explica": "Un fuerte viento del este dejó el mar seco.",
+      "verificada": true
+    },
+    {
+      "id": "q018",
+      "tema": "exodo",
+      "p": "¿Cómo llamó el pueblo al alimento que caía del cielo en el desierto?",
+      "o": [
+        "Pan de oro",
+        "Miel del cielo",
+        "Maná"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 16, 31"
+      },
+      "cita": null,
+      "explica": "La casa de Israel lo llamó maná.",
+      "verificada": true
+    },
+    {
+      "id": "q019",
+      "tema": "exodo",
+      "p": "¿A quiénes manda respetar el cuarto mandamiento?",
+      "o": [
+        "A tu padre y a tu madre",
+        "A tus maestros",
+        "A los reyes"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 20, 12"
+      },
+      "cita": null,
+      "explica": "Respeta a tu padre y a tu madre.",
+      "verificada": true
+    },
+    {
+      "id": "q020",
+      "tema": "exodo",
+      "p": "¿Qué ídolo fabricó el pueblo mientras Moisés estaba en el monte?",
+      "o": [
+        "Un ternero de metal batido",
+        "Un león de piedra",
+        "Un águila de madera"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Éxodo 32, 4"
+      },
+      "cita": null,
+      "explica": "Fabricaron un ternero de metal batido.",
+      "verificada": true
+    },
+    {
+      "id": "q021",
+      "tema": "exodo",
+      "p": "¿Qué animal habló con Balaam?",
+      "o": [
+        "Un camello",
+        "Un perro",
+        "Su burra"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Números 22, 28"
+      },
+      "cita": null,
+      "explica": "El Señor abrió la boca de la burra.",
+      "verificada": true
+    },
+    {
+      "id": "q022",
+      "tema": "exodo",
+      "p": "¿Cómo manda amar a Dios el libro del Deuteronomio?",
+      "o": [
+        "Solo con ofrendas y sacrificios",
+        "Solo con palabras",
+        "Con todo el corazón, el alma y las fuerzas"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Deuteronomio 6, 5"
+      },
+      "cita": null,
+      "explica": "Amarás al Señor con todo tu corazón, alma y fuerzas.",
+      "verificada": true
+    },
+    {
+      "id": "q023",
+      "tema": "historia",
+      "p": "¿Qué sucedió con las murallas de Jericó?",
+      "o": [
+        "Se llenaron de agua",
+        "Se derrumbaron",
+        "Se cubrieron de niebla"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Josué 6, 20"
+      },
+      "cita": null,
+      "explica": "Las murallas de Jericó se derrumbaron.",
+      "verificada": true
+    },
+    {
+      "id": "q024",
+      "tema": "historia",
+      "p": "¿Qué no debía cortarse Sansón, según su consagración a Dios?",
+      "o": [
+        "El cabello",
+        "Las uñas",
+        "La barba"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jueces 16, 17"
+      },
+      "cita": null,
+      "explica": "Estaba consagrado a Dios: nunca había pasado la navaja por su cabeza.",
+      "verificada": true
+    },
+    {
+      "id": "q025",
+      "tema": "historia",
+      "p": "¿A quién le dijo Rut: «Tu pueblo será mi pueblo»?",
+      "o": [
+        "A Booz",
+        "A Orfá",
+        "A Noemí"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Rut 1, 16"
+      },
+      "cita": null,
+      "explica": "Rut se lo dijo a su suegra Noemí.",
+      "verificada": true
+    },
+    {
+      "id": "q026",
+      "tema": "historia",
+      "p": "¿Quién respondió al Señor: «Habla, que tu servidor escucha»?",
+      "o": [
+        "Elí",
+        "Samuel",
+        "David"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Samuel 3, 10"
+      },
+      "cita": null,
+      "explica": "Samuel respondió al llamado del Señor.",
+      "verificada": true
+    },
+    {
+      "id": "q027",
+      "tema": "historia",
+      "p": "¿Con qué derribó David al gigante Goliat?",
+      "o": [
+        "Con una piedra lanzada con la honda",
+        "Con una espada",
+        "Con una lanza"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Samuel 17, 49"
+      },
+      "cita": null,
+      "explica": "David lo derribó con una piedra de su honda.",
+      "verificada": true
+    },
+    {
+      "id": "q028",
+      "tema": "historia",
+      "p": "¿Quién ungió a David como rey en medio de sus hermanos?",
+      "o": [
+        "Samuel",
+        "Natán",
+        "Elías"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Samuel 16, 13"
+      },
+      "cita": null,
+      "explica": "Samuel tomó el cuerno de aceite y ungió a David.",
+      "verificada": true
+    },
+    {
+      "id": "q029",
+      "tema": "historia",
+      "p": "¿Qué ciudad conquistó David y la hizo su capital?",
+      "o": [
+        "Belén",
+        "Hebrón",
+        "Jerusalén"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "2 Samuel 5, 6-9"
+      },
+      "cita": null,
+      "explica": "David tomó la fortaleza de Sión: la ciudad de David.",
+      "verificada": true
+    },
+    {
+      "id": "q030",
+      "tema": "historia",
+      "p": "¿Qué le pidió Salomón a Dios para gobernar a su pueblo?",
+      "o": [
+        "Saber juzgar y distinguir el bien del mal",
+        "Una vida muy larga",
+        "Muchas riquezas"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Reyes 3, 9-11"
+      },
+      "cita": null,
+      "explica": "Pidió inteligencia para ejercer la justicia.",
+      "verificada": true
+    },
+    {
+      "id": "q031",
+      "tema": "historia",
+      "p": "¿Qué cayó del cielo sobre el holocausto cuando Elías oró en el Carmelo?",
+      "o": [
+        "Granizo",
+        "Fuego",
+        "Maná"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Reyes 18, 38"
+      },
+      "cita": null,
+      "explica": "Cayó fuego del Señor y consumió el holocausto.",
+      "verificada": true
+    },
+    {
+      "id": "q032",
+      "tema": "historia",
+      "p": "¿Qué aves le traían pan y carne al profeta Elías?",
+      "o": [
+        "Palomas",
+        "Águilas",
+        "Cuervos"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Reyes 17, 6"
+      },
+      "cita": null,
+      "explica": "Los cuervos le traían pan y carne.",
+      "verificada": true
+    },
+    {
+      "id": "q033",
+      "tema": "historia",
+      "p": "¿Quién adoptó como hija a Ester cuando murieron sus padres?",
+      "o": [
+        "Amán",
+        "Mardoqueo",
+        "Asuero"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Ester 2, 7"
+      },
+      "cita": null,
+      "explica": "Mardoqueo la adoptó como hija.",
+      "verificada": true
+    },
+    {
+      "id": "q034",
+      "tema": "historia",
+      "p": "¿Qué nombre reveló el ángel que acompañó a Tobías?",
+      "o": [
+        "Rafael",
+        "Gabriel",
+        "Miguel"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Tobías 12, 15"
+      },
+      "cita": null,
+      "explica": "El ángel dijo: «Yo soy Rafael».",
+      "verificada": true
+    },
+    {
+      "id": "q035",
+      "tema": "profetas",
+      "p": "¿Dónde arrojaron a Daniel por orar a su Dios?",
+      "o": [
+        "En un horno ardiente",
+        "En un foso de leones",
+        "En una cisterna seca"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Daniel 6, 17"
+      },
+      "cita": null,
+      "explica": "Lo echaron al foso de los leones.",
+      "verificada": true
+    },
+    {
+      "id": "q036",
+      "tema": "profetas",
+      "p": "¿Dónde arrojaron a Sidrac, Misac y Abdénago?",
+      "o": [
+        "En un foso de leones",
+        "En un horno de fuego",
+        "En el mar"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Daniel 3, 20"
+      },
+      "cita": null,
+      "explica": "Los arrojaron al horno de fuego ardiente.",
+      "verificada": true
+    },
+    {
+      "id": "q037",
+      "tema": "profetas",
+      "p": "¿Qué animal se tragó a Jonás?",
+      "o": [
+        "Una ballena azul",
+        "Un cocodrilo",
+        "Un gran pez"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jonás 2, 1"
+      },
+      "cita": null,
+      "explica": "El Señor envió un gran pez que se tragó a Jonás.",
+      "verificada": true
+    },
+    {
+      "id": "q038",
+      "tema": "profetas",
+      "p": "¿A qué ciudad envió Dios a Jonás a predicar?",
+      "o": [
+        "Babilonia",
+        "Jericó",
+        "Nínive"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jonás 1, 2"
+      },
+      "cita": null,
+      "explica": "Dios lo envió a la gran ciudad de Nínive.",
+      "verificada": true
+    },
+    {
+      "id": "q039",
+      "tema": "profetas",
+      "p": "¿Qué nombre llevará el hijo anunciado por Isaías?",
+      "o": [
+        "Josué",
+        "Emmanuel",
+        "Samuel"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Isaías 7, 14"
+      },
+      "cita": null,
+      "explica": "Isaías anuncia que se llamará Emmanuel.",
+      "verificada": true
+    },
+    {
+      "id": "q040",
+      "tema": "profetas",
+      "p": "¿Quiénes cantaban «Santo, santo, santo» en la visión de Isaías?",
+      "o": [
+        "Los pastores",
+        "Los serafines",
+        "Los levitas"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Isaías 6, 2-3"
+      },
+      "cita": null,
+      "explica": "Los serafines proclamaban la santidad de Dios.",
+      "verificada": true
+    },
+    {
+      "id": "q041",
+      "tema": "profetas",
+      "p": "¿Cuándo dice el Señor que conoció a Jeremías?",
+      "o": [
+        "Cuando fue nombrado rey",
+        "Cuando llegó a Egipto",
+        "Antes de formarlo en el seno materno"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Jeremías 1, 5"
+      },
+      "cita": null,
+      "explica": "El Señor lo conocía antes de formarlo en el vientre.",
+      "verificada": true
+    },
+    {
+      "id": "q042",
+      "tema": "profetas",
+      "p": "¿Qué vio Ezequiel en el valle?",
+      "o": [
+        "Huesos secos",
+        "Rebaños de ovejas",
+        "Una ciudad en llamas"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Ezequiel 37, 1-2"
+      },
+      "cita": null,
+      "explica": "El valle estaba lleno de huesos.",
+      "verificada": true
+    },
+    {
+      "id": "q043",
+      "tema": "profetas",
+      "p": "¿A qué se dedicaba el profeta Amós?",
+      "o": [
+        "Era sacerdote del templo",
+        "Cuidaba rebaños y trataba sicómoros",
+        "Era soldado"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Amós 7, 14"
+      },
+      "cita": null,
+      "explica": "Amós era cuidador de rebaños y trataba los sicómoros.",
+      "verificada": true
+    },
+    {
+      "id": "q044",
+      "tema": "profetas",
+      "p": "¿Qué ciudad anuncia Miqueas como origen del futuro gobernante de Israel?",
+      "o": [
+        "Belén",
+        "Nazaret",
+        "Jericó"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Miqueas 5, 1"
+      },
+      "cita": null,
+      "explica": "Miqueas anuncia que saldrá de Belén.",
+      "verificada": true
+    },
+    {
+      "id": "q045",
+      "tema": "profetas",
+      "p": "¿En qué animal llega el rey humilde anunciado por Zacarías?",
+      "o": [
+        "En un burro",
+        "En un caballo de guerra",
+        "En un camello"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Zacarías 9, 9"
+      },
+      "cita": null,
+      "explica": "El rey viene humilde, montado sobre un burro.",
+      "verificada": true
+    },
+    {
+      "id": "q046",
+      "tema": "sabiduria",
+      "p": "¿Qué es el Señor para el salmista en el Salmo 23?",
+      "o": [
+        "Su maestro",
+        "Su pastor",
+        "Su guerrero"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Salmos 23, 1"
+      },
+      "cita": null,
+      "explica": "El Señor es mi pastor, nada me falta.",
+      "verificada": true
+    },
+    {
+      "id": "q047",
+      "tema": "sabiduria",
+      "p": "¿Quién debe alabar al Señor, según el último salmo?",
+      "o": [
+        "Todo ser que respira",
+        "Solo los sacerdotes",
+        "Solo los reyes"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Salmos 150, 6"
+      },
+      "cita": null,
+      "explica": "Todo ser que respira alabe al Señor.",
+      "verificada": true
+    },
+    {
+      "id": "q048",
+      "tema": "sabiduria",
+      "p": "¿Qué es el comienzo del saber, según Proverbios?",
+      "o": [
+        "El temor del Señor",
+        "La riqueza",
+        "La fuerza"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Proverbios 1, 7"
+      },
+      "cita": null,
+      "explica": "El comienzo del saber es el temor del Señor.",
+      "verificada": true
+    },
+    {
+      "id": "q049",
+      "tema": "sabiduria",
+      "p": "¿Qué hay bajo el sol para todo, según Eclesiastés?",
+      "o": [
+        "Un precio",
+        "Un momento",
+        "Una frontera"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Eclesiastés 3, 1"
+      },
+      "cita": null,
+      "explica": "Hay un momento para todo.",
+      "verificada": true
+    },
+    {
+      "id": "q050",
+      "tema": "sabiduria",
+      "p": "¿Quién dijo: «El Señor me lo dio, el Señor me lo quitó»?",
+      "o": [
+        "Moisés",
+        "Salomón",
+        "Job"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Job 1, 21"
+      },
+      "cita": null,
+      "explica": "Job bendijo a Dios en medio de su prueba.",
+      "verificada": true
+    },
+    {
+      "id": "q051",
+      "tema": "vida de Jesús",
+      "p": "¿A qué pueblo de Galilea fue enviado el ángel Gabriel?",
+      "o": [
+        "Cafarnaúm",
+        "Caná",
+        "Nazaret"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 1, 26"
+      },
+      "cita": null,
+      "explica": "Gabriel fue enviado a Nazaret.",
+      "verificada": true
+    },
+    {
+      "id": "q052",
+      "tema": "vida de Jesús",
+      "p": "¿Qué nombre debía ponerle María al hijo anunciado por el ángel?",
+      "o": [
+        "Juan",
+        "Jesús",
+        "Emanuel"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 1, 31"
+      },
+      "cita": null,
+      "explica": "El ángel le dijo que lo llamara Jesús.",
+      "verificada": true
+    },
+    {
+      "id": "q053",
+      "tema": "vida de Jesús",
+      "p": "¿En qué ciudad nació Jesús?",
+      "o": [
+        "Nazaret",
+        "Belén",
+        "Jerusalén"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 2, 4-7"
+      },
+      "cita": null,
+      "explica": "José y María subieron a Belén, donde nació Jesús.",
+      "verificada": true
+    },
+    {
+      "id": "q054",
+      "tema": "vida de Jesús",
+      "p": "¿A quiénes se les anunció primero el nacimiento de Jesús?",
+      "o": [
+        "A unos sacerdotes",
+        "A unos soldados",
+        "A unos pastores"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 2, 8-11"
+      },
+      "cita": null,
+      "explica": "El ángel se apareció a unos pastores.",
+      "verificada": true
+    },
+    {
+      "id": "q055",
+      "tema": "vida de Jesús",
+      "p": "¿Quiénes llegaron de Oriente a Jerusalén buscando al rey de los judíos?",
+      "o": [
+        "Unos pescadores",
+        "Unos soldados",
+        "Unos magos"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 2, 1"
+      },
+      "cita": null,
+      "explica": "Llegaron unos magos de Oriente.",
+      "verificada": true
+    },
+    {
+      "id": "q056",
+      "tema": "vida de Jesús",
+      "p": "¿A qué país huyó José con María y el niño?",
+      "o": [
+        "Siria",
+        "Grecia",
+        "Egipto"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 2, 14"
+      },
+      "cita": null,
+      "explica": "Huyeron a Egipto.",
+      "verificada": true
+    },
+    {
+      "id": "q057",
+      "tema": "vida de Jesús",
+      "p": "¿Cuántos años tenía Jesús cuando se quedó en el Templo?",
+      "o": [
+        "Doce",
+        "Ocho",
+        "Quince"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 2, 42"
+      },
+      "cita": null,
+      "explica": "Jesús tenía doce años.",
+      "verificada": true
+    },
+    {
+      "id": "q058",
+      "tema": "vida de Jesús",
+      "p": "¿Quién bautizó a Jesús en el Jordán?",
+      "o": [
+        "Juan el Bautista",
+        "Pedro",
+        "Santiago"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 3, 13"
+      },
+      "cita": null,
+      "explica": "Jesús fue bautizado por Juan.",
+      "verificada": true
+    },
+    {
+      "id": "q059",
+      "tema": "vida de Jesús",
+      "p": "¿Cuántos días ayunó Jesús en el desierto?",
+      "o": [
+        "Siete",
+        "Tres",
+        "Cuarenta"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 4, 2"
+      },
+      "cita": null,
+      "explica": "Ayunó cuarenta días y cuarenta noches.",
+      "verificada": true
+    },
+    {
+      "id": "q060",
+      "tema": "vida de Jesús",
+      "p": "¿Qué oficio tenían Simón y Andrés cuando Jesús los llamó?",
+      "o": [
+        "Pescadores",
+        "Pastores",
+        "Recaudadores"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 4, 18"
+      },
+      "cita": null,
+      "explica": "Eran pescadores y echaban la red al mar.",
+      "verificada": true
+    },
+    {
+      "id": "q061",
+      "tema": "vida de Jesús",
+      "p": "¿Cuántos discípulos eligió Jesús para enviarlos como apóstoles?",
+      "o": [
+        "Siete",
+        "Doce",
+        "Cuatro"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 10, 1"
+      },
+      "cita": null,
+      "explica": "Jesús llamó a sus doce discípulos.",
+      "verificada": true
+    },
+    {
+      "id": "q062",
+      "tema": "vida de Jesús",
+      "p": "¿En qué convirtió Jesús el agua en las bodas de Caná?",
+      "o": [
+        "En leche",
+        "En vino",
+        "En aceite"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 2, 9"
+      },
+      "cita": null,
+      "explica": "El agua se convirtió en vino.",
+      "verificada": true
+    },
+    {
+      "id": "q063",
+      "tema": "vida de Jesús",
+      "p": "¿A quién resucitó Jesús llamándolo a salir del sepulcro?",
+      "o": [
+        "A Lázaro",
+        "A Jairo",
+        "A Nicodemo"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 11, 43"
+      },
+      "cita": null,
+      "explica": "Jesús gritó: «Lázaro, sal fuera».",
+      "verificada": true
+    },
+    {
+      "id": "q064",
+      "tema": "vida de Jesús",
+      "p": "¿Qué hizo Jesús para llegar hasta la barca de los discípulos?",
+      "o": [
+        "Nadó hasta ellos",
+        "Caminó sobre el agua",
+        "Cruzó en otra barca"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 14, 25"
+      },
+      "cita": null,
+      "explica": "Jesús fue hacia ellos caminando sobre el mar.",
+      "verificada": true
+    },
+    {
+      "id": "q065",
+      "tema": "vida de Jesús",
+      "p": "¿Cuántos panes y peces tenían los discípulos antes de alimentar a los cinco mil hombres?",
+      "o": [
+        "Tres panes y cinco peces",
+        "Cinco panes y dos peces",
+        "Doce panes y cuatro peces"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 14, 17-21"
+      },
+      "cita": null,
+      "explica": "Tenían cinco panes y dos peces.",
+      "verificada": true
+    },
+    {
+      "id": "q066",
+      "tema": "vida de Jesús",
+      "p": "¿Qué hizo Zaqueo para poder ver a Jesús?",
+      "o": [
+        "Se escondió en una casa",
+        "Pidió ayuda a un soldado",
+        "Se subió a un árbol"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 19, 4"
+      },
+      "cita": null,
+      "explica": "Zaqueo corrió y se subió a un árbol.",
+      "verificada": true
+    },
+    {
+      "id": "q067",
+      "tema": "vida de Jesús",
+      "p": "¿Por dónde bajaron al paralítico para llegar hasta Jesús?",
+      "o": [
+        "Por una ventana",
+        "Por una puerta trasera",
+        "Por el techo"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Marcos 2, 4"
+      },
+      "cita": null,
+      "explica": "Abrieron el techo y bajaron la camilla.",
+      "verificada": true
+    },
+    {
+      "id": "q068",
+      "tema": "vida de Jesús",
+      "p": "¿Qué hizo Jesús durante la tempestad en el lago?",
+      "o": [
+        "Calmó el viento y el mar",
+        "Pidió que remaran más fuerte",
+        "Ordenó volver a la orilla"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Marcos 4, 39"
+      },
+      "cita": null,
+      "explica": "Jesús increpó al viento y el mar se calmó.",
+      "verificada": true
+    },
+    {
+      "id": "q069",
+      "tema": "vida de Jesús",
+      "p": "¿A quiénes llevó Jesús al monte de la Transfiguración?",
+      "o": [
+        "A Andrés, Felipe y Tomás",
+        "A Mateo, Judas y Simón",
+        "A Pedro, Santiago y Juan"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 17, 1"
+      },
+      "cita": null,
+      "explica": "Llevó a Pedro, Santiago y su hermano Juan.",
+      "verificada": true
+    },
+    {
+      "id": "q070",
+      "tema": "vida de Jesús",
+      "p": "¿Qué tomó Jesús en sus manos y bendijo durante la Última Cena?",
+      "o": [
+        "Pescado",
+        "Aceite",
+        "Pan"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 26, 26"
+      },
+      "cita": null,
+      "explica": "Jesús tomó pan, lo bendijo y lo partió.",
+      "verificada": true
+    },
+    {
+      "id": "q071",
+      "tema": "vida de Jesús",
+      "p": "¿Por cuántas monedas de plata entregó Judas a Jesús?",
+      "o": [
+        "Veinte",
+        "Cien",
+        "Treinta"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 26, 15"
+      },
+      "cita": null,
+      "explica": "Le pagaron treinta monedas de plata.",
+      "verificada": true
+    },
+    {
+      "id": "q072",
+      "tema": "vida de Jesús",
+      "p": "¿Qué se oyó después de que Pedro negó a Jesús por tercera vez?",
+      "o": [
+        "Sonó una trompeta",
+        "Tronó en el cielo",
+        "Un gallo cantó"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 26, 74"
+      },
+      "cita": null,
+      "explica": "En seguida cantó un gallo.",
+      "verificada": true
+    },
+    {
+      "id": "q073",
+      "tema": "vida de Jesús",
+      "p": "¿Cómo se llamaba el lugar donde crucificaron a Jesús?",
+      "o": [
+        "Getsemaní",
+        "Betania",
+        "Gólgota (la Calavera)"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 19, 17"
+      },
+      "cita": null,
+      "explica": "Salió hacia el lugar llamado Gólgota.",
+      "verificada": true
+    },
+    {
+      "id": "q074",
+      "tema": "vida de Jesús",
+      "p": "¿Quién estaba junto a la cruz de Jesús con el discípulo amado?",
+      "o": [
+        "Su madre, María",
+        "Marta",
+        "Ana"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 19, 25-26"
+      },
+      "cita": null,
+      "explica": "Junto a la cruz estaba su madre.",
+      "verificada": true
+    },
+    {
+      "id": "q075",
+      "tema": "vida de Jesús",
+      "p": "¿A quién llamó por su nombre Jesús resucitado junto al sepulcro?",
+      "o": [
+        "A Pedro",
+        "A María Magdalena",
+        "A Tomás"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 20, 1-18"
+      },
+      "cita": null,
+      "explica": "Jesús la llamó por su nombre: «María».",
+      "verificada": true
+    },
+    {
+      "id": "q076",
+      "tema": "vida de Jesús",
+      "p": "¿Qué discípulo dudó hasta ver las heridas del Resucitado?",
+      "o": [
+        "Felipe",
+        "Tomás",
+        "Bartolomé"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 20, 27"
+      },
+      "cita": null,
+      "explica": "Jesús invitó a Tomás a tocar sus manos y su costado.",
+      "verificada": true
+    },
+    {
+      "id": "q077",
+      "tema": "vida de Jesús",
+      "p": "¿A qué aldea iban los dos discípulos que se encontraron con Jesús resucitado?",
+      "o": [
+        "Betania",
+        "Jericó",
+        "Emaús"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 24, 13"
+      },
+      "cita": null,
+      "explica": "Iban a una aldea llamada Emaús.",
+      "verificada": true
+    },
+    {
+      "id": "q078",
+      "tema": "vida de Jesús",
+      "p": "¿En nombre de quién mandó Jesús bautizar a todos los pueblos?",
+      "o": [
+        "Del Padre, del Hijo y del Espíritu Santo",
+        "De Moisés y los profetas",
+        "De los apóstoles"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 28, 19"
+      },
+      "cita": null,
+      "explica": "Bautícenlos en el nombre del Padre, del Hijo y del Espíritu Santo.",
+      "verificada": true
+    },
+    {
+      "id": "q079",
+      "tema": "vida de Jesús",
+      "p": "¿A quién entregó Dios por amor al mundo, según Juan 3?",
+      "o": [
+        "A un ángel",
+        "A su Hijo único",
+        "A un profeta"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 3, 16"
+      },
+      "cita": null,
+      "explica": "Dios entregó a su Hijo único.",
+      "verificada": true
+    },
+    {
+      "id": "q080",
+      "tema": "vida de Jesús",
+      "p": "¿Cómo llama el Evangelio de Juan a quien existía en el principio?",
+      "o": [
+        "El Trueno",
+        "La Montaña",
+        "La Palabra"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Juan 1, 1"
+      },
+      "cita": null,
+      "explica": "En el principio existía la Palabra.",
+      "verificada": true
+    },
+    {
+      "id": "q081",
+      "tema": "parábolas",
+      "p": "¿Qué animales cuidaba el hijo menor en el país lejano?",
+      "o": [
+        "Ovejas",
+        "Cerdos",
+        "Camellos"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 15, 15"
+      },
+      "cita": null,
+      "explica": "Lo mandaron a cuidar cerdos.",
+      "verificada": true
+    },
+    {
+      "id": "q082",
+      "tema": "parábolas",
+      "p": "¿Quién se detuvo a ayudar al hombre herido en el camino?",
+      "o": [
+        "Un samaritano",
+        "Un sacerdote",
+        "Un levita"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 10, 33"
+      },
+      "cita": null,
+      "explica": "Un samaritano lo vio y se compadeció.",
+      "verificada": true
+    },
+    {
+      "id": "q083",
+      "tema": "parábolas",
+      "p": "¿Cuánto fruto daba, como máximo, la tierra buena de la parábola del sembrador?",
+      "o": [
+        "Cien por uno",
+        "Mil por uno",
+        "Veinte por uno"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 13, 8"
+      },
+      "cita": null,
+      "explica": "Dio fruto: unos ciento, otros sesenta, otros treinta.",
+      "verificada": true
+    },
+    {
+      "id": "q084",
+      "tema": "parábolas",
+      "p": "¿A qué semilla compara Jesús el Reino de los cielos?",
+      "o": [
+        "A un grano de mostaza",
+        "A un grano de trigo",
+        "A una semilla de uva"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 13, 31"
+      },
+      "cita": null,
+      "explica": "El Reino es como un grano de mostaza.",
+      "verificada": true
+    },
+    {
+      "id": "q085",
+      "tema": "parábolas",
+      "p": "¿Cuántas ovejas tenía el pastor que fue a buscar a la perdida?",
+      "o": [
+        "Cien",
+        "Doce",
+        "Mil"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 15, 4"
+      },
+      "cita": null,
+      "explica": "El pastor tenía cien ovejas.",
+      "verificada": true
+    },
+    {
+      "id": "q086",
+      "tema": "parábolas",
+      "p": "¿Qué no llevaron consigo las jóvenes descuidadas de la parábola de las diez jóvenes?",
+      "o": [
+        "Aceite para las lámparas",
+        "Un cántaro de agua",
+        "Un vestido de fiesta"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 25, 3"
+      },
+      "cita": null,
+      "explica": "Tomaron sus lámparas sin llevar más aceite.",
+      "verificada": true
+    },
+    {
+      "id": "q087",
+      "tema": "parábolas",
+      "p": "¿Cuántos talentos le dio el señor al primer servidor?",
+      "o": [
+        "Cinco",
+        "Diez",
+        "Uno"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 25, 15"
+      },
+      "cita": null,
+      "explica": "A uno le dio cinco talentos.",
+      "verificada": true
+    },
+    {
+      "id": "q088",
+      "tema": "parábolas",
+      "p": "¿Sobre qué construyó su casa el hombre prudente?",
+      "o": [
+        "Sobre roca",
+        "Sobre arena",
+        "Sobre un monte de tierra"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 7, 24"
+      },
+      "cita": null,
+      "explica": "El hombre prudente edificó sobre roca.",
+      "verificada": true
+    },
+    {
+      "id": "q089",
+      "tema": "parábolas",
+      "p": "¿Quiénes subieron al Templo a orar en la parábola de Jesús?",
+      "o": [
+        "Un fariseo y un publicano",
+        "Un sacerdote y un levita",
+        "Dos escribas"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Lucas 18, 10"
+      },
+      "cita": null,
+      "explica": "Un fariseo y un publicano subieron a orar.",
+      "verificada": true
+    },
+    {
+      "id": "q090",
+      "tema": "enseñanzas de Jesús",
+      "p": "¿Quiénes verán a Dios, según las Bienaventuranzas?",
+      "o": [
+        "Los de corazón limpio",
+        "Los que más hablan",
+        "Los que más poseen"
+      ],
+      "c": 0,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Mateo 5, 8"
+      },
+      "cita": null,
+      "explica": "Dichosos los de corazón limpio, porque verán a Dios.",
+      "verificada": true
+    },
+    {
+      "id": "q091",
+      "tema": "hechos",
+      "p": "¿Cómo se veían las lenguas que se posaron sobre los apóstoles en Pentecostés?",
+      "o": [
+        "Como de agua",
+        "Como de fuego",
+        "Como de luz blanca"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 2, 3"
+      },
+      "cita": null,
+      "explica": "Aparecieron lenguas como de fuego.",
+      "verificada": true
+    },
+    {
+      "id": "q092",
+      "tema": "hechos",
+      "p": "¿Cerca de qué ciudad se le apareció Jesús a Saulo?",
+      "o": [
+        "Roma",
+        "Atenas",
+        "Damasco"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 9, 3"
+      },
+      "cita": null,
+      "explica": "Fue cerca de Damasco.",
+      "verificada": true
+    },
+    {
+      "id": "q093",
+      "tema": "hechos",
+      "p": "¿Quién fue apedreado y se considera el primer mártir cristiano?",
+      "o": [
+        "Santiago",
+        "Esteban",
+        "Bernabé"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 7, 59"
+      },
+      "cita": null,
+      "explica": "Esteban oraba mientras lo apedreaban.",
+      "verificada": true
+    },
+    {
+      "id": "q094",
+      "tema": "hechos",
+      "p": "¿En qué ciudad se llamó «cristianos» a los discípulos por primera vez?",
+      "o": [
+        "En Jerusalén",
+        "En Antioquía",
+        "En Corinto"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hechos 11, 26"
+      },
+      "cita": null,
+      "explica": "En Antioquía los discípulos fueron llamados cristianos.",
+      "verificada": true
+    },
+    {
+      "id": "q095",
+      "tema": "cartas",
+      "p": "¿Cuál es la mayor de las tres virtudes según 1 Corintios 13?",
+      "o": [
+        "La fe",
+        "El amor",
+        "La esperanza"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Corintios 13, 13"
+      },
+      "cita": null,
+      "explica": "Son válidas la fe, la esperanza y el amor; la mayor es el amor.",
+      "verificada": true
+    },
+    {
+      "id": "q096",
+      "tema": "cartas",
+      "p": "¿Cuál de estas cosas es fruto del Espíritu, según san Pablo?",
+      "o": [
+        "La envidia",
+        "La paz",
+        "La ira"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Gálatas 5, 22"
+      },
+      "cita": null,
+      "explica": "El fruto del Espíritu es caridad, alegría, paz...",
+      "verificada": true
+    },
+    {
+      "id": "q097",
+      "tema": "cartas",
+      "p": "¿Qué pide san Pablo a los filipenses que hagan siempre en el Señor?",
+      "o": [
+        "Ayunar",
+        "Alegrarse",
+        "Callar"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Filipenses 4, 4"
+      },
+      "cita": null,
+      "explica": "Alégrense siempre en el Señor.",
+      "verificada": true
+    },
+    {
+      "id": "q098",
+      "tema": "cartas",
+      "p": "¿Qué es «la certeza de cosas que no se pueden ver», según Hebreos?",
+      "o": [
+        "La riqueza",
+        "La ley",
+        "La fe"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Hebreos 11, 1"
+      },
+      "cita": null,
+      "explica": "La fe es la certeza de cosas que no se pueden ver.",
+      "verificada": true
+    },
+    {
+      "id": "q099",
+      "tema": "cartas",
+      "p": "¿Cómo está la fe sin obras, según la carta de Santiago?",
+      "o": [
+        "Dormida",
+        "Escondida",
+        "Muerta"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Santiago 2, 26"
+      },
+      "cita": null,
+      "explica": "La fe sin obras está muerta.",
+      "verificada": true
+    },
+    {
+      "id": "q100",
+      "tema": "cartas",
+      "p": "¿Qué es Dios, según la primera carta de san Juan?",
+      "o": [
+        "Silencio",
+        "Amor",
+        "Tiempo"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Juan 4, 8"
+      },
+      "cita": null,
+      "explica": "Dios es amor.",
+      "verificada": true
+    },
+    {
+      "id": "q101",
+      "tema": "cartas",
+      "p": "¿A qué animal compara san Pedro al diablo?",
+      "o": [
+        "A una serpiente",
+        "A un lobo",
+        "A un león rugiente"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "1 Pedro 5, 8"
+      },
+      "cita": null,
+      "explica": "Ronda como león rugiente buscando a quién devorar.",
+      "verificada": true
+    },
+    {
+      "id": "q102",
+      "tema": "apocalipsis",
+      "p": "¿Qué dos letras griegas se atribuye el Señor en el Apocalipsis?",
+      "o": [
+        "Beta y Gamma",
+        "Sigma y Delta",
+        "Alfa y Omega"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 1, 8"
+      },
+      "cita": null,
+      "explica": "El Señor Dios dice: «Yo soy el Alfa y la Omega».",
+      "verificada": true
+    },
+    {
+      "id": "q103",
+      "tema": "apocalipsis",
+      "p": "¿Qué ciudad vio Juan bajar del cielo, desde Dios?",
+      "o": [
+        "Nazaret",
+        "Babilonia",
+        "La nueva Jerusalén"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 21, 2"
+      },
+      "cita": null,
+      "explica": "Vio la ciudad santa, la nueva Jerusalén.",
+      "verificada": true
+    },
+    {
+      "id": "q104",
+      "tema": "apocalipsis",
+      "p": "¿Qué enjugará Dios de los ojos de su pueblo en la Jerusalén nueva?",
+      "o": [
+        "El polvo",
+        "Las lágrimas",
+        "El sudor"
+      ],
+      "c": 1,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 21, 4"
+      },
+      "cita": null,
+      "explica": "Dios enjugará las lágrimas de sus ojos.",
+      "verificada": true
+    },
+    {
+      "id": "q105",
+      "tema": "apocalipsis",
+      "p": "¿Dónde dice Jesús que está llamando en el Apocalipsis?",
+      "o": [
+        "A la ventana",
+        "Al camino",
+        "A la puerta"
+      ],
+      "c": 2,
+      "fuente": {
+        "tipo": "biblia",
+        "ref": "Apocalipsis 3, 20"
+      },
+      "cita": null,
+      "explica": "Jesús dice: «Estoy a la puerta y llamo».",
+      "verificada": true
+    }
+  ]
+}
