@@ -26,6 +26,8 @@ h1{font-size:30px;font-weight:500;margin:18px 0 6px;color:var(--m)}
 </style></head><body>
 <div id="app"></div>
 <script>
+// La página vieja (GitHub) manda a la nueva en Cloudflare, así los QR ya repartidos siguen andando.
+if(/github\.io$/i.test(location.hostname)){location.replace('https://bibliapp-catolica.pages.dev/'+location.search);}
 var PLAY='https://play.google.com/store/apps/details?id=ar.com.offline.biblia';
 var ua=navigator.userAgent||'';
 var esAndroid=/Android/i.test(ua);
